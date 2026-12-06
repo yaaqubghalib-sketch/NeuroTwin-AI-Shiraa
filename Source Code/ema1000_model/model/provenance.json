@@ -1,0 +1,12 @@
+{
+  "model_version": "NeuroTwin-V2-18E-EMA1000",
+  "source_training_checkpoint_sha256": "4970ff523ca42550ef8682fd7f245c501e380aefa08cca270bef3f835790986e",
+  "exported_state_sha256": "b0237c96441c8d80c438ae7b42967ef8727ddce5431569a25b13436a33757810",
+  "source_state_key": "ema",
+  "original_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+  "full_training_checkpoint_retained": true,
+  "scheduler": "none in 18E; fixed LR",
+  "optimizer_scaler_rng_present": true,
+  "resume_execution_tested_here": false,
+  "license_note": "For authorized research team only. Verify BraTS and MONAI bundle terms before sharing any model or derived data."
+}
